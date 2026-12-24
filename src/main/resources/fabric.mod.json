@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "blackhole",
+	"version": "${version}",
+	"name": "Black Hole",
+	"description": "A remote that brings a black hole down from the sky, with lensing rendered by Veil.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.ExampleMod"],
+		"client": ["com.example.client.ExampleModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"veil": ">=4.0.0"
+	}
+}
